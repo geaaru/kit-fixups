@@ -35,4 +35,8 @@ pep517_standalone:
                     -i {} + || die
                 distutils-r1_src_prepare
             }
+            pkg_postinst() {
+                einfo "THIS IS MY FIRST AUTOGEN!"
+            }
+
 
